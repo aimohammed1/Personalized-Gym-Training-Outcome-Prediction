@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Open the App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 700px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+
+        .step {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border-left: 4px solid #667eea;
+        }
+
+        .step h2 {
+            color: #667eea;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .step p {
+            color: #333;
+            line-height: 1.6;
+            margin: 5px 0;
+        }
+
+        code {
+            background: #e9ecef;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: #d63384;
+            font-weight: bold;
+        }
+
+        .warning {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .success {
+            background: #d1e7dd;
+            border: 2px solid #198754;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: transform 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <h1>🏋️ Gym Calories Prediction App</h1>
+
+        <div class="warning">
+            <strong>⚠️ Important:</strong> You need to open the correct file to see the app interface!
+        </div>
+
+        <div class="step">
+            <h2>Step 1: Make Sure Backend is Running</h2>
+            <p>You should have a terminal/command prompt window showing:</p>
+            <p><code>✓ Model loaded successfully!</code></p>
+            <p><code>* Running on http://127.0.0.1:5000</code></p>
+        </div>
+
+        <div class="step">
+            <h2>Step 2: Open the Frontend File</h2>
+            <p>📁 Navigate to your project folder:</p>
+            <p><code>E:\Personalized Gym Training Outcome Prediction</code></p>
+            <br>
+            <p>📂 Open this folder: <code>frontend</code></p>
+            <br>
+            <p>🌐 Double-click this file: <code>index.html</code></p>
+            <br>
+            <p><strong>Full path:</strong></p>
+            <p><code>E:\Personalized Gym Training Outcome Prediction\frontend\index.html</code></p>
+        </div>
+
+        <div class="success">
+            <strong>✅ Correct Way:</strong> Open <code>frontend/index.html</code> directly in your browser<br>
+            <strong>❌ Wrong Way:</strong> Do NOT navigate to <code>http://localhost:5000</code> in the browser
+        </div>
+
+        <div class="step">
+            <h2>What You Should See</h2>
+            <p>✅ A dark-themed prediction form</p>
+            <p>✅ Language toggle button (English/Arabic)</p>
+            <p>✅ Input fields for age, gender, weight, etc.</p>
+            <p>✅ "Predict Calories Burned" button</p>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px; color: #666;">
+            <p>If you see JSON text instead of the form, you're looking at the wrong page!</p>
+        </div>
+    </div>
+</body>
+
+</html>
